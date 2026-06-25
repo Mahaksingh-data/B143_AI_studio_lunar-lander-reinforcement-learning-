@@ -1,0 +1,6 @@
+gymnasium[box2d]>=0.29.1
+torch>=2.0.0
+numpy>=1.24.0
+pyyaml>=6.0
+tensorboard>=2.12.0
+swig>=4.0.0

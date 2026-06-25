@@ -1,0 +1,22 @@
+# Environment Configuration
+env:
+  name: "LunarLander-v3"  
+
+# D3QN Hyperparameters
+rl:
+  gamma: 0.99                  # Discount factor
+  lr: 0.0005                   # Learning rate for Adam optimizer
+  batch_size: 64               # Sample size per training step
+  buffer_capacity: 50000       # Maximum size of experience replay buffer
+  target_update_freq: 1000     # Policy network to target network every N steps
+  
+  # Epsilon-Greedy Exploration
+  epsilon_start: 1.0
+  epsilon_end: 0.01
+  epsilon_decay: 0.996         # Decaying the exploration rate per episode
+  
+  # Training Parameters
+  max_episodes: 500            # Total episodes to run
+  max_steps: 1000              # Maximum steps per episode
+  warmup_steps: 1000           # Steps to take before initiating training updates
+  log_dir: "runs/lunar_lander" # TensorBoard log directory
